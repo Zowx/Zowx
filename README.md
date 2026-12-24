@@ -1,33 +1,31 @@
-Développeur fullstack freelance, basé à Niort. TypeScript côté front comme back.
+### Enzo MORIN, développeur freelance à Niort
 
-Je prends un produit web du cadrage jusqu'à la production : API, back-office, temps réel, paiement en ligne, déploiement et hébergement.
+Applications sur mesure, automatisation et agents IA. TypeScript côté front comme côté back.
 
-## Stack principale
-
-**Backend** : NestJS, Django, Prisma, PostgreSQL, Redis
-
-**Frontend** : React, Next.js, Angular, Vite, Tailwind CSS
-
-**Cloud** : AWS (ECS, RDS, S3, CloudFront, Terraform), Azure (App Service, Functions, Bicep)
-
-**DevOps** : Docker, GitHub Actions, CI/CD, VPS auto-hébergé
-
-**Autre** : Python, Rust
+Je prends un projet de la première idée à la mise en ligne : interface, API, paiement, hébergement, puis passation documentée.
 
 ## Projets
 
-- **BasketBoard** : SaaS de gestion de clubs de basket, en production et facturé via Stripe ([basketboard.fr](https://basketboard.fr)). NestJS, React, PostgreSQL, Docker.
-- **Odelix** (RTE, 2024-2026) : outil de pilotage des écarts du patrimoine industriel, d'un dépôt vide au déploiement national. Angular, Django, PostgreSQL.
-- **Marketplace client** : livrée de bout en bout au forfait, avec temps réel et paiement en ligne. React, NestJS, Socket.IO, Stripe.
-- **Cloud Azure** : application 3-tiers déployée sur Azure avec IaC Bicep ([repo](https://github.com/Zowx/deploiement-appweb-azure)).
+- **[Drup](https://drup.fr)** : marketplace où les prix baissent en direct, livrée de bout en bout pour un client. React, NestJS, PostgreSQL, Socket.IO, Stripe.
+- **Odelix** (RTE, 2024-2026) : outil de pilotage des écarts du patrimoine industriel, d'un dépôt vide au déploiement national. Un traitement hebdomadaire passé de 4 h à 30 min par région. Angular, Django, PostgreSQL.
+- **Assistant immo** : agent IA en test chez un agent immobilier. Il lit les mails et prépare les réponses en brouillon, sans jamais rien envoyer. Python, API Claude, Docker.
+- **Majordome** : mon assistant personnel, une quarantaine d'agents IA avec des droits limités, plus de 1 000 tests. Python, Claude, Telegram.
+- **[BasketBoard](https://basketboard.fr)** : SaaS de gestion de clubs de basket, que j'ai conçu, mis en production et facturé via Stripe. NestJS, React, PostgreSQL, Docker.
 
-La plupart de ces dépôts sont privés : le détail est sur [zowx.dev](https://zowx.dev).
+La plupart de ces dépôts sont privés : le détail est sur [zowx.dev](https://zowx.dev). En public : [une application 3-tiers sur Azure](https://github.com/Zowx/deploiement-appweb-azure) avec Bicep et CI/CD.
 
-## Formation
+## Stack
 
-Mastère Expert en développement web, Ynov Campus Nantes (2024-2026)
+**Front** : React, Next.js, Angular, Vite, Tailwind CSS
 
-## Contact
+**Back** : NestJS, Django, Prisma, PostgreSQL, Redis
+
+**IA** : API Claude, agents, serveurs MCP, Python
+
+**Infra** : Docker, GitHub Actions, Terraform, AWS, Azure, VPS
+
+## Me contacter
 
 [![Portfolio](https://img.shields.io/badge/zowx.dev-111111?style=flat&logo=googlechrome&logoColor=white)](https://zowx.dev)
+[![Malt](https://img.shields.io/badge/Malt-FC5757?style=flat&logo=malt&logoColor=white)](https://www.malt.fr/profile/enzomorin)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enzo-morin/)
